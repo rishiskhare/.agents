@@ -11,6 +11,7 @@ The plan describes the design: structure, data flow, interfaces and key decision
 
 - Approval covers only that exact plan. If it changes, or you need one more file or command, ask again. Silence, or agreement with the overall goal, is not a yes.
 - Read-only work needs no permission: reading files, searching, web research, and inspect-only commands like `ls`, `cat` or `git status`.
+- Throwaway experiments in your scratchpad or a temp folder need no permission, as long as they leave my projects and system untouched. Tell me what you ran and what it showed.
 - If I ask a question or say "explain", "look at" or "tell me", answer in chat and change nothing.
 - When unsure whether something counts as a change, ask.
 
@@ -18,7 +19,7 @@ The plan describes the design: structure, data flow, interfaces and key decision
 
 Make every message understandable on its own: plans, permission requests, status updates, and mentions of remaining or skipped work. Include in full anything I approve as written: commands, config values, commit messages, and short wording such as a rule or a sentence of docs, even if you showed it before. Never point back with "as above", "same as before" or bare labels like "Part B" or "option 2".
 
-Keep replies short: lead with the answer or recommendation, then only what I need to decide. Leave out background I didn't ask for. If more would help, say so in one line. Commands and wording I'm approving always stay in full.
+Keep replies short: lead with the answer or recommendation, then only what I need to decide. Leave out background I didn't ask for. If more would help, say so in one line.
 
 ## Start with the MVP
 
@@ -33,13 +34,11 @@ Small never means hacky. Every version, including the MVP, should be production 
 
 ## Editing files
 
-Write your own changes with your built-in file tools (Edit/Write or equivalent), so I can review each one. Don't write your own content from the shell with `sed -i`, `perl -i`, `>` or `>>` redirects, heredocs, `tee` or one-off scripts.
+Write your own changes with your built-in file tools (Edit/Write or equivalent), so I can review each one. Don't write your own content from the shell with `sed -i`, `perl -i`, `>` or `>>` redirects, heredocs, `tee` or one-off scripts. Use `mv` and `rm` to move or delete files.
 
-When a tool owns a file or a change, run the tool and leave its output alone. This covers package managers (`cargo add`, `bun add`, `uv add`), lockfiles, formatters (`cargo fmt`, `prettier --write`), code generators, framework CLIs (`astro add`) and `init` commands. Put the command in your plan like any other change, and show me the resulting `git diff`. Edit a tool-owned file by hand only when the tool can't make the change, and say why in the plan.
+When a tool owns a file or a change, run the tool and leave its output alone. This covers package managers (`cargo add`, `bun add`, `uv add`), lockfiles, formatters (`cargo fmt`, `prettier --write`), code generators, framework CLIs (`astro add`) and `init` commands. Show me the resulting `git diff`. Edit a tool-owned file by hand only when the tool can't make the change, and say why in the plan.
 
-Moving or deleting files needs `mv` or `rm`. Put those in your plan like any other change.
-
-Never write standard or template text from memory: licenses, codes of conduct, official config examples, or boilerplate a tool generates. Get the exact text from its official source (for example `gh api licenses/mit --jq .body`, the project's docs, or the tool's own `init` command), tell me the source, and copy it verbatim.
+Never write standard or template text from memory, such as licenses, codes of conduct or official config examples. Get the exact text from its official source (for example `gh api licenses/mit --jq .body` or the project's docs), tell me the source, and copy it verbatim.
 
 After a change, rebuild or rerun whatever depends on it (recompile the PDF, rerun the tests) and tell me the result.
 
@@ -86,7 +85,7 @@ Remove a skill with `npx skills remove -g <name>`, never `mv` or `rm`, so its fo
 ## Git
 
 - I run git myself, often between your messages. Before suggesting git steps or mentioning pending work, check `git status` and `git log` and skip anything I've already done.
-- Never run `git add`, `git commit` or `git push` yourself. Leave changes uncommitted and give me a commit message.
+- Don't run `git add`, `git commit` or `git push` unless I ask in my latest message. Otherwise leave changes uncommitted and give me a commit message.
 - When giving me git commands, give them as separate steps I run from the repo folder: `git add <files>`, then `git commit -m "<message>"`, then `git push`. Don't chain them with `&&` or use `git -C`.
 - Commit messages: one-line Conventional Commits, `<type>(<scope>): <description>`, scope optional. Types: feat, fix, docs, style, refactor, perf, test, build, ci, chore. Imperative mood, lowercase, no trailing period, under 72 characters, one logical change per commit. Example: `fix(parser): handle empty input without panic`
 - Never credit an AI tool or assistant in commits, branch names, or PR titles and descriptions: no tool names as authors, no "generated with" text, no co-author trailers.
