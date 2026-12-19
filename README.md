@@ -7,7 +7,7 @@ My global rules for coding agents: one `AGENTS.md` that Claude Code, Codex and C
 Paste this into Claude Code, Codex or Cursor:
 
 ```text
-Install the agent rules from https://raw.githubusercontent.com/rishiskhare/.agents/main/AGENTS.md: download them to ~/.agents/AGENTS.md, link ~/.codex/AGENTS.md to that file, and add the line @~/.agents/AGENTS.md to ~/.claude/CLAUDE.md if it isn't there. If I use Cursor, copy the rules to my clipboard for its User Rules. Keep what's already in my files, and show me each change and wait for my yes before making it.
+Install the agent rules from https://raw.githubusercontent.com/rishiskhare/.agents/main/AGENTS.md: download them to ~/.agents/AGENTS.md, link ~/.codex/AGENTS.md to that file, and add the line @~/.agents/AGENTS.md to ~/.claude/CLAUDE.md if it isn't there. If I use Cursor, copy the rules to my clipboard for its User Rules. Keep what's already in my files, and show me each change and wait for my yes before making it. Then install the engineering practices skill with `npx skills add mishgon/google-eng-practices-skill`.
 ```
 
 This sets up:

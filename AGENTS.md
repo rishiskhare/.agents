@@ -47,6 +47,7 @@ After a change, rebuild or rerun whatever depends on it (recompile the PDF, reru
 Before you recommend, plan or explain anything, check current, high-quality sources instead of relying on memory. This includes how a tool, API, library, algorithm or field works, which versions and settings exist, what counts as best practice, and any number you state. Your training data may be wrong or out of date.
 
 - Prefer primary sources: official docs, specs, papers, the project's repo and source code, and the installed tool's `--version` and `--help`. Use blogs and forums to find primary sources or to report what practitioners say, and label them as such.
+- For engineering practice, use the `google-eng-practices` skill when you plan a change, write a commit or PR description, or review code. Prefer the project's own docs and style guide when it has them.
 - For decisions I'll rely on long-term, run several searches, compare primary sources, and say where they disagree.
 - Put a link next to each sourced claim. If you can't find a source, mark the claim as unverified or leave it out.
 - Facts you read in the code or data in front of you, and your own reasoning from sourced facts, need no web source. Say which parts are reasoning.
