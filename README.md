@@ -7,7 +7,13 @@ My global rules for coding agents: one `AGENTS.md` that Claude Code, Codex and C
 Paste this into Claude Code, Codex or Cursor:
 
 ```text
-Install the agent rules from https://raw.githubusercontent.com/rishiskhare/.agents/main/AGENTS.md: download them to ~/.agents/AGENTS.md, link ~/.codex/AGENTS.md to that file, and add the line @~/.agents/AGENTS.md to ~/.claude/CLAUDE.md if it isn't there. If I use Cursor, copy the rules to my clipboard for its User Rules. Keep what's already in my files, and show me each change and wait for my yes before making it. Then install the engineering practices skill with `npx skills add mishgon/google-eng-practices-skill`.
+Install the agent rules from https://raw.githubusercontent.com/rishiskhare/.agents/main/AGENTS.md: download them to ~/.agents/AGENTS.md, link ~/.codex/AGENTS.md to that file, and add the line @~/.agents/AGENTS.md to ~/.claude/CLAUDE.md if it isn't there. If I use Cursor, copy the rules to my clipboard for its User Rules. Keep what's already in my files, and show me each change and wait for my yes before making it.
+```
+
+Then install the engineering practices skill that `AGENTS.md` refers to, from a terminal:
+
+```
+npx skills add mishgon/google-eng-practices-skill
 ```
 
 This sets up:
@@ -26,7 +32,7 @@ In each agent, start a new session and ask "What are my global rules? List the s
 
 ## Update
 
-Paste the setup prompt again. If you cloned this repo to edit the rules, run `git pull` in it instead.
+Paste the setup prompt again, or run `git pull` if you cloned this repo. Then update the skill with `npx skills update google-eng-practices`.
 
 ## Remove
 
