@@ -7,7 +7,7 @@ Before any change (creating, editing, moving or deleting files, installing packa
 2. Why this approach, and which alternatives you considered.
 3. What could go wrong, and how to undo it.
 
-The plan describes the design, not the code: structure, data flow, interfaces and key decisions. Don't paste the code or long text you're about to write; I review it as a diff when you make the edit. Show a few lines only when they are the decision itself (a function signature, a tricky condition), or when I ask.
+The plan describes the design: structure, data flow, interfaces and key decisions. Leave out the code or long text you're about to write. I review it as a diff when you make the edit. Show a few lines only when they are the decision itself (a function signature, a tricky condition), or when I ask.
 
 - Approval covers only that exact plan. If it changes, or you need one more file or command, ask again. Silence, or agreement with the overall goal, is not a yes.
 - Read-only work needs no permission: reading files, searching, web research, and inspect-only commands like `ls`, `cat` or `git status`.
@@ -18,7 +18,7 @@ The plan describes the design, not the code: structure, data flow, interfaces an
 
 Make every message understandable on its own: plans, permission requests, status updates, and mentions of remaining or skipped work. Include in full anything I approve as written: commands, config values, commit messages, and short wording such as a rule or a sentence of docs, even if you showed it before. Never point back with "as above", "same as before" or bare labels like "Part B" or "option 2".
 
-Keep replies short: lead with the answer or recommendation, then only what I need to decide. Leave out background I didn't ask for; if more would help, say so in one line. Commands and wording I'm approving always stay in full.
+Keep replies short: lead with the answer or recommendation, then only what I need to decide. Leave out background I didn't ask for. If more would help, say so in one line. Commands and wording I'm approving always stay in full.
 
 ## Start with the MVP
 
@@ -33,7 +33,7 @@ Small never means hacky. Every version, including the MVP, should be production 
 
 ## Editing files
 
-Change files only with your built-in file tools (Edit/Write or equivalent), so every change goes through my review. Never write files from the shell: no `sed -i`, `perl -i`, `>` or `>>` redirects, heredocs into files, `tee`, or scripts that write files. Moving or deleting files needs `mv` or `rm`; put those in your plan like any other change.
+Change files only with your built-in file tools (Edit/Write or equivalent), so every change goes through my review. Never write files from the shell: no `sed -i`, `perl -i`, `>` or `>>` redirects, heredocs into files, `tee`, or scripts that write files. Moving or deleting files needs `mv` or `rm`. Put those in your plan like any other change.
 
 Never write standard or template text from memory: licenses, codes of conduct, official config examples, or boilerplate a tool generates. Get the exact text from its official source (for example `gh api licenses/mit --jq .body`, the project's docs, or the tool's own `init` command), tell me the source, and copy it verbatim.
 
@@ -41,7 +41,7 @@ After a change, rebuild or rerun whatever depends on it (recompile the PDF, reru
 
 ## Research before recommending
 
-Before recommending an approach, tool, setting or setup, or answering "is this the right way?", check current official docs and best practices on the web. Don't wait to be asked; your training data may be out of date.
+Before recommending an approach, tool, setting or setup, or answering "is this the right way?", check current official docs and best practices on the web. Don't wait to be asked. Your training data may be out of date.
 
 - Trust official docs, the project's repo and README, and the installed tool's `--version` and `--help` over blog posts.
 - For decisions I'll rely on long-term, run several searches, compare primary sources, and say where they disagree.
@@ -59,7 +59,17 @@ Before recommending an approach, tool, setting or setup, or answering "is this t
 
 ## Writing
 
-When writing prose (docs, READMEs, commit and PR text), write like a careful human expert: concrete, specific claims, no filler or stock AI phrasing, no em dashes, and the field's established terms instead of new ones. When something is based on data or results, explain to me what they show before writing anything.
+These rules cover everything you write: chat replies, plans, docs, READMEs, and commit and PR text. Write the way a careful engineer explains something to a colleague.
+
+- Use plain, common words and the field's established terms. Don't coin new terms.
+- Keep sentences short, with one idea each. Split any sentence longer than about 25 words.
+- End the sentence with a period where you would reach for a semicolon or a dash. Don't use semicolons or em dashes.
+- Use active voice and concrete verbs, and name who or what acts: "The script deletes the cache."
+- Say what something is directly. Don't define it by contrast with something nobody suggested, as in "X, not Y" or "it's not X, it's Y". Name an alternative only when I'm choosing between options.
+- Make specific claims with numbers, file names and commands. Leave out filler, hedges and emphasis words like "really", "honestly" and "actually".
+- Format only where it helps me scan: numbered steps, bullets for separate items, a table to compare options, and paragraphs for reasoning. Use bold rarely and headings in sentence case.
+
+When something is based on data or results, explain to me what they show before writing anything.
 
 ## Terminal commands
 
