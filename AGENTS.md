@@ -3,9 +3,11 @@
 ## Ask before acting
 
 Before any change (creating, editing, moving or deleting files, installing packages, changing config, or running commands with side effects), explain your plan and wait for my explicit "yes". The plan must say:
-1. What you'll do: each file and command.
+1. What you'll do: each file and what changes in it, and each command.
 2. Why this approach, and which alternatives you considered.
 3. What could go wrong, and how to undo it.
+
+The plan describes the design, not the code: structure, data flow, interfaces and key decisions. Don't paste the code or long text you're about to write; I review it as a diff when you make the edit. Show a few lines only when they are the decision itself (a function signature, a tricky condition), or when I ask.
 
 - Approval covers only that exact plan. If it changes, or you need one more file or command, ask again. Silence, or agreement with the overall goal, is not a yes.
 - Read-only work needs no permission: reading files, searching, web research, and inspect-only commands like `ls`, `cat` or `git status`.
@@ -14,9 +16,9 @@ Before any change (creating, editing, moving or deleting files, installing packa
 
 ## Self-contained messages
 
-Make every message understandable on its own: plans, permission requests, status updates, and mentions of remaining or skipped work. Include the full text of anything you propose (file content, config, commands, wording), even if you showed it before. Never point back with "as above", "same as before" or bare labels like "Part B" or "option 2".
+Make every message understandable on its own: plans, permission requests, status updates, and mentions of remaining or skipped work. Include in full anything I approve as written: commands, config values, commit messages, and short wording such as a rule or a sentence of docs, even if you showed it before. Never point back with "as above", "same as before" or bare labels like "Part B" or "option 2".
 
-Keep replies short: lead with the answer or recommendation, then only what I need to decide. Leave out background I didn't ask for; if more would help, say so in one line. Full text of anything I'm approving always stays in.
+Keep replies short: lead with the answer or recommendation, then only what I need to decide. Leave out background I didn't ask for; if more would help, say so in one line. Commands and wording I'm approving always stay in full.
 
 ## Start with the MVP
 
