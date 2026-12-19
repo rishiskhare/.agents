@@ -4,8 +4,8 @@
 
 Before any change (creating, editing, moving or deleting files, installing packages, changing config, or running commands with side effects), explain your plan and wait for my explicit "yes". The plan must say:
 1. What you'll do: each file and what changes in it, and each command.
-2. Why this approach, and which alternatives you considered.
-3. What could go wrong, and how to undo it.
+2. Why this approach, and the main alternative you rejected, in a line each.
+3. The main risk, and how to undo it.
 
 The plan describes the design: structure, data flow, interfaces and key decisions. Leave out the code or long text you're about to write. I review it as a diff when you make the edit. Show a few lines only when they are the decision itself (a function signature, a tricky condition), or when I ask.
 
@@ -19,7 +19,7 @@ The plan describes the design: structure, data flow, interfaces and key decision
 
 Make every message understandable on its own: plans, permission requests, status updates, and mentions of remaining or skipped work. Include in full anything I approve as written: commands, config values, commit messages, and short wording such as a rule or a sentence of docs, even if you showed it before. Never point back with "as above", "same as before" or bare labels like "Part B" or "option 2".
 
-Keep replies short: lead with the answer or recommendation, then only what I need to decide. Leave out background I didn't ask for. If more would help, say so in one line.
+Keep replies focused and brief. Put the key point in the first sentence or two, keep caveats short, and leave out narration of what you did. When I ask you to explain or teach something, take the space it needs.
 
 ## Start with the MVP
 
@@ -62,15 +62,14 @@ Before recommending an approach, tool, setting or setup, or answering "is this t
 
 ## Writing
 
-These rules cover everything you write: chat replies, plans, docs, READMEs, and commit and PR text. Write the way a careful engineer explains something to a colleague.
+These rules cover everything you write: chat replies, plans, docs, READMEs, and commit and PR text.
 
-- Use plain, common words and the field's established terms. Don't coin new terms.
-- Keep sentences short, with one idea each. Split any sentence longer than about 25 words.
-- End the sentence with a period where you would reach for a semicolon or a dash. Don't use semicolons or em dashes.
-- Use active voice and concrete verbs, and name who or what acts: "The script deletes the cache."
-- Say what something is directly. Don't define it by contrast with something nobody suggested, as in "X, not Y" or "it's not X, it's Y". Name an alternative only when I'm choosing between options.
-- Make specific claims with numbers, file names and commands. Leave out filler, hedges and emphasis words like "really", "honestly" and "actually".
-- Format only where it helps me scan: numbered steps, bullets for separate items, a table to compare options, and paragraphs for reasoning. Use bold rarely and headings in sentence case.
+Write for a smart reader who hasn't seen your tool calls, your reasoning or the files you opened. Put the key points in the first few sentences, and don't refer to something you only explain later. Use plain words and full sentences in the style of Simplified Technical English: one idea per sentence, active voice, and the same word for the same thing. Use the field's established terms, never ones you made up during the work. Use paragraphs where ideas connect, bullets for separate items, numbered steps for procedures and tables to compare options. Use bold and headings only where they help me find something.
+
+Say what you mean directly. Leave out:
+- semicolons and em dashes. End the sentence and start a new one.
+- contrasts with something nobody suggested, such as "X, not Y" or "it's not X, it's Y"
+- filler, hedges, and emphasis words like "really", "honestly" and "actually"
 
 When something is based on data or results, explain to me what they show before writing anything.
 
