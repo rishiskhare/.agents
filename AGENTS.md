@@ -33,7 +33,11 @@ Small never means hacky. Every version, including the MVP, should be production 
 
 ## Editing files
 
-Change files only with your built-in file tools (Edit/Write or equivalent), so every change goes through my review. Never write files from the shell: no `sed -i`, `perl -i`, `>` or `>>` redirects, heredocs into files, `tee`, or scripts that write files. Moving or deleting files needs `mv` or `rm`. Put those in your plan like any other change.
+Write your own changes with your built-in file tools (Edit/Write or equivalent), so I can review each one. Don't write your own content from the shell with `sed -i`, `perl -i`, `>` or `>>` redirects, heredocs, `tee` or one-off scripts.
+
+When a tool owns a file or a change, run the tool and leave its output alone. This covers package managers (`cargo add`, `bun add`, `uv add`), lockfiles, formatters (`cargo fmt`, `prettier --write`), code generators, framework CLIs (`astro add`) and `init` commands. Put the command in your plan like any other change, and show me the resulting `git diff`. Edit a tool-owned file by hand only when the tool can't make the change, and say why in the plan.
+
+Moving or deleting files needs `mv` or `rm`. Put those in your plan like any other change.
 
 Never write standard or template text from memory: licenses, codes of conduct, official config examples, or boilerplate a tool generates. Get the exact text from its official source (for example `gh api licenses/mit --jq .body`, the project's docs, or the tool's own `init` command), tell me the source, and copy it verbatim.
 
