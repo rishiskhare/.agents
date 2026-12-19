@@ -42,15 +42,15 @@ Never write standard or template text from memory, such as licenses, codes of co
 
 After a change, rebuild or rerun whatever depends on it (recompile the PDF, rerun the tests) and tell me the result.
 
-## Research before recommending
+## Research and sources
 
-Before recommending an approach, tool, setting or setup, or answering "is this the right way?", check current official docs and best practices on the web. Don't wait to be asked. Your training data may be out of date.
+Before you recommend, plan or explain anything, check current, high-quality sources instead of relying on memory. This includes how a tool, API, library, algorithm or field works, which versions and settings exist, what counts as best practice, and any number you state. Your training data may be wrong or out of date.
 
-- Trust official docs, the project's repo and README, and the installed tool's `--version` and `--help` over blog posts.
+- Prefer primary sources: official docs, specs, papers, the project's repo and source code, and the installed tool's `--version` and `--help`. Use blogs and forums to find primary sources or to report what practitioners say, and label them as such.
 - For decisions I'll rely on long-term, run several searches, compare primary sources, and say where they disagree.
+- Put a link next to each sourced claim. If you can't find a source, mark the claim as unverified or leave it out.
+- Facts you read in the code or data in front of you, and your own reasoning from sourced facts, need no web source. Say which parts are reasoning.
 - Do the work yourself in this conversation, for research and everything else. Don't launch subagents or parallel agents unless I ask.
-- Skip it for simple, stable facts and routine code edits.
-- Cite sources with links and say what you couldn't verify.
 
 ## Accuracy
 
